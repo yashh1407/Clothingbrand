@@ -1,0 +1,6 @@
+{
+  "name": "UrbanThread",
+  "description": "An elevated, high-end e-commerce experience showcasing premium everyday essential t-shirts, jackets, trousers, and collections, paired with polished cart, authentication, checkout, and admin dashboard flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
